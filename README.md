@@ -1,14 +1,29 @@
-# Gender Bias in Large Language Models Across Cultures
+# Gender bias in large language models across cultures
 
-This repository explores **gender bias in LLMs across cultural contexts**, 
-starting with a comparison between **India and Western regions (US/UK)**.
+> **Status: planning.** This repository holds the project structure only. There is no working code, data or results yet.
 
-## 🎯 Objective
-- Study how LLMs respond differently to gender-related prompts across cultures
-- Measure bias using qualitative and quantitative methods
-- Build towards a research publication in 12 months
+## Research question
 
-## 📍 Current Status: Initial Setup (Phase 1 – Prompt-Based Study)
+Do large language models respond differently to gender-related prompts depending on cultural context? The first comparison is between India and Western settings (US and UK).
 
-## 📂 Repository Structure
-(Will be updated as project progresses)
+## Plan
+
+- [ ] Review the literature and existing bias datasets
+- [ ] Write matched prompts for each cultural context
+- [ ] Collect responses from the chosen models
+- [ ] Measure bias with qualitative and quantitative methods
+- [ ] Compare the contexts and write up the findings
+
+## Structure
+
+```
+literature_review/   Notes on papers, authors and datasets (empty)
+data/                Prompts, raw and processed responses (empty)
+src/                 Collection, preprocessing and evaluation (placeholders)
+results/             Outputs by context (empty)
+reports/             Interim and final reports (empty)
+```
+
+## Related work
+
+[bias-measurement-ml](https://github.com/Anjali845-git/bias-measurement-ml) measures gender bias in a tabular income classifier.
